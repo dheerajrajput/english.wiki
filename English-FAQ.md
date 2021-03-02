@@ -8,5 +8,12 @@ there are two types of clause
 
 phrase: does not contain subject and verb and does not make much sense when used allone.
 
+Different types of phrase
+1. Noun phrase
+2. Verb phrase
+
+
+
+
 
 
