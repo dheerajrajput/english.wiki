@@ -1,2 +1,2 @@
-## Differentiate
-## authorise vs authorize 
+### Differentiate
+### authorise vs authorize 
