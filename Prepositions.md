@@ -20,5 +20,5 @@
 * By - when we talk about general mode of transport. like i will travel by train instead of plain.
 
 
-
+- preposition for locations
 
