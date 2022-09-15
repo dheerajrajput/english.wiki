@@ -17,7 +17,7 @@
 - Preposition for transportation
 * On - when we actually travel and you can walk or stand in the vehicle
 * In - when we actually travel and you are not able to walk or stand in the vehicle
-* By - when we talk about general mode of transport.
+* By - when we talk about general mode of transport. like i will travel by train instead of plain.
 
 
 
