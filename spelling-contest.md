@@ -3,3 +3,5 @@
 
 physically
 together 
+
+collar
