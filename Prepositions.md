@@ -43,6 +43,9 @@ Juli with dheeraj for last 2 years
  -- I am with you 
  > I am with raj on this
  
+- to express emotion behind an action. 
+  he opens the gate with fear
+  He writes the letter with teary eyes
 
 ***
 usage of by
