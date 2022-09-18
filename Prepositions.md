@@ -22,3 +22,26 @@
 
 - preposition for locations
 
+***
+usage of with
+
+- when we are using tools or weapons .. i am cutting my apple with knife
+- when two people or things are physically tog
+
+
+***
+usage of by
+
+*** 
+usage of from
+
+*** 
+usage of to
+
+***
+usage of since and for
+
+Since: Since is used with some specific time reference like 2020, 8 PM, 12th August.. I am playing cricket since 1920
+for : for is used with some unspecific time.. like 2 years, 2 days...i am playing cricket for 2 years.
+
+
