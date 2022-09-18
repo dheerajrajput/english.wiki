@@ -25,7 +25,7 @@
 ***
 usage of with
 
-- when we are using tools or weapons .. i am cutting my apple with knife
+- when we are using tools or weapons or ingredients.. i am cutting my apple with knife
 
 - when two people or things are physically together or they are in a relationship
 
