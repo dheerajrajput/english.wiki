@@ -5,3 +5,5 @@ physically
 together 
 
 collar
+
+exercise 
