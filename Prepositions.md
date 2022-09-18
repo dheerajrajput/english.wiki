@@ -26,12 +26,18 @@
 usage of with
 
 - when we are using tools or weapons .. i am cutting my apple with knife
+
 - when two people or things are physically together or they are in a relationship
 
 I was with juli last night.
 i am eating bread with butter
 Juli with dheeraj for last 2 years
 
+- when someone or something has something.
+ Dog with red color
+ Person with red hair
+ House with swimming pool.
+ Job with better salary.
 
 ***
 usage of by
