@@ -49,6 +49,19 @@ Juli with dheeraj for last 2 years
 
 ***
 usage of by
+- for general transportation as mentioned above
+- for proximity or next to 
+  i park my bike by the supermarket
+   i put mobile by my bed.
+- time (not later than)
+i have to complete my assignment by Monday
+
+- to show method to do something
+you can loose weight by exercising daily 
+
+- reflexive pronoun doing something by oneself
+
+i can do it by myself.
 
 *** 
 usage of from
