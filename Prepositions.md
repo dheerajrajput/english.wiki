@@ -47,6 +47,8 @@ Juli with dheeraj for last 2 years
   he opens the gate with fear
   He writes the letter with teary eyes
 
+
+
 ***
 usage of by
 - for general transportation as mentioned above
@@ -80,6 +82,10 @@ can you run to the doctor.
 
 -  in place of up to 
   - water was up to my knees 
+
+- in place of until in case of time
+Meridith worked to (OR until, till) five and then left.
+We're going to wait another three weeks to the end of the month. 
 
 - usage of for 
 - for is use for benefits.
