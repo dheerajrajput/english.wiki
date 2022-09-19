@@ -74,13 +74,26 @@ usage of to
 I prefer tea to coffee.
 
 - direction or destination
+we are traveling to Paris next week.
 
-can you run to doctor.
+can you run to the doctor.
 
 -  in place of up to 
   - water was up to my knees 
 
+- usage of for 
+- for is use for benefits.
+Tea is good for your health.
 
+- duration or period of time
+i am living here for 2 months.
+
+-- helping someone or ask for help
+can you do something for me
+i am making tea for my wife
+
+- to explain the function or use of something
+This glass is used for drinking
 
 ***
 usage of since and for
