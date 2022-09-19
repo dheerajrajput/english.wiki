@@ -69,6 +69,19 @@ usage of from
 *** 
 usage of to
 
+- To highlight preference 
+
+I prefer tea to coffee.
+
+- direction or destination
+
+can you run to doctor.
+
+-  in place of up to 
+  - water was up to my knees 
+
+
+
 ***
 usage of since and for
 
